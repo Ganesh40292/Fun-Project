@@ -1,0 +1,17 @@
+{
+  "name": "HOSHIZORA 22 — 22nd Century Starry Workshop",
+  "short_name": "HOSHIZORA 22",
+  "description": "Cosmic 3D anime workshop featuring Doraemon 4D Pocket blueprints, Chrono Atlas, Web Audio synth, and traveler postcards.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040916",
+  "theme_color": "#040916",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
